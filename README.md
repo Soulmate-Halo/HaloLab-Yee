@@ -1,3 +1,8 @@
+<p align=center>
+  <a href=https://qlsoulmate.com><img src=assets/hostbox-group-qr-2026.jpg width=170 alt=QR></a><br>
+  <b><a href=https://qlsoulmate.com>qlsoulmate.com</a></b> | 算力站，扫码进模型搭建交流群
+</p>
+
 # HaloLab Yee 加速模块 4.3.0
 
 Yee 是一个面向大模型推理服务的投机解码加速模块。它把服务读过、写过的 token 记下来，新请求和历史内容重复时，直接把后续内容复制成草稿，交给服务正在用的加速头（草稿头）去验证。每个复制来的 token 都由目标模型逐个核对，命中得越多，解码步数越少。
